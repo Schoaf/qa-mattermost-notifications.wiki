@@ -1,3 +1,4 @@
+# Example:
 ![Sample post](https://github.com/Schoaf/qa-mattermost-notifications/blob/master/docs/MattermostPlugin_post.png)
 
 # Credits: 
