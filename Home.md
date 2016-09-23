@@ -1,3 +1,5 @@
+![Sample post](https://github.com/Schoaf/qa-mattermost-notifications/blob/master/docs/MattermostPlugin_post.png)
+
 # Credits: 
 This plug-in was derived from the HipChat plug-in for Q2A by jhubert (https://github.com/jhubert/qa-hipchat-notifications).
 
