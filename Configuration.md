@@ -1,9 +1,9 @@
-# Configuration:
-## Open the configuration:
+
+# Open the configuration:
 Open the plig-ins configuration menu by clicking on 'options'.
 ![Admin Panel Plugin](https://github.com/Schoaf/qa-mattermost-notifications/blob/master/docs/MattermostPlugin_admin1.png)
 
-## Configuration options:
+# Configuration options:
 Straight forward:
 ![Admin Panel full configuration](https://github.com/Schoaf/qa-mattermost-notifications/blob/master/docs/MattermostPlugin_admin2.png)
 * **Incomming webhook URI:** Create a new 'Incomming Webhook' in Mattermost. Once it is created you will see the webhooks URL including the token. Copy that URL here.
